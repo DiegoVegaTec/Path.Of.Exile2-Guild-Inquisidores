@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://diegovegatec.github.io/Path.Of.Exile2-Guild-Inquisidores/sitemap.xml
